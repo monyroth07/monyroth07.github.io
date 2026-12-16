@@ -17,10 +17,10 @@ show_minimal: false             # remove all clutter
 
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
-navigation:                     # accepts {file, title, url, icon, sidebaricon}
-  - {file: "about_me.md", sidebaricon: home}
-  - {file: "archive.html", sidebaricon: pen}
-  - {file: "projects.md", title: "Projects", sidebaricon: folder}
+navigation:
+  - {title: "About me", url: "/about_me/", sidebaricon: home}
+  - {title: "Projects", url: "/projects/", sidebaricon: folder}
+  - {title: "Archive", url: "/archive/", sidebaricon: pen}
 
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
