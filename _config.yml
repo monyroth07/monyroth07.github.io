@@ -1,6 +1,6 @@
 title: "Keo Vonmonyroth"
 author: "Keo Vonmonyroth"
-description: "My blog"
+description: "Monyroth's website"
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
@@ -20,6 +20,7 @@ show_minimal: false             # remove all clutter
 navigation:
   - {title: "About me", url: "/about_me/", sidebaricon: home}
   - {title: "Projects", url: "/projects/", sidebaricon: folder}
+  - {title: "Talks & Vlogs", url: "/talks/", sidebaricon: video}
   - {title: "Archive", url: "/archive/", sidebaricon: pen}
 
 
