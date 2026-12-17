@@ -1,48 +1,45 @@
-<figure style="float:right; margin:0 0 1em 1em; width:40%;">
-    <img src="http://monyroth07.github.io/assets/images/monyroth.jpg" style="width:100%;" alt="">
-    <figcaption>Data/AI Engineer
-    </figcaption>
+<figure style="float:right; margin:0 0 1em 1.5em; width:30%;">
+    <img src="{{ '/assets/images/monyroth.jpg' | relative_url }}" style="width:100%;" alt="Portrait of Keo Vonmonyroth">
+    <figcaption>Data and AI Engineer</figcaption>
 </figure>
 
-I am interested in optimization, LLM, machine learning, deep learning and IoT (Internet of Things).
+I am a Data Engineer at [Dynamic Advanced Group](https://www.dynamic.com.kh/). My interests include optimization, large language models (LLMs), machine learning, deep learning, and the Internet of Things (IoT).
 
-Currently, I am currently working as Data Engineer at [Dynamic Advanced Group](https://www.dynamic.com.kh/) and conducting research in Artificial Intelligence (AI) and Machine Learning (ML).
-I graduated from in __Institute of Technology of Cambodia__.
-The manuscript of my engineering research can be found [here](https://monyroth07.github.io/assets/Keo_vonmonyroth_thesis.pdf)
+I earned an Engineer’s Degree in Data Science from the **Institute of Technology of Cambodia**. My engineering thesis is available [here](https://monyroth07.github.io/assets/Keo_vonmonyroth_thesis.pdf).
 
-# Education:
+## Experience
 
-__02/2020 - 02/2025__ : _Engineer’s Degree in Data Science_, **Institute of Technology of Cambodia**, Cambodia
+**Oct 2025–Present — Data Engineer**, [Dynamic Advanced Group](https://www.dynamic.com.kh/)
 
-# Professional Experiences:
+**Jan 2025–Jul 2025 — AI Engineer**, [AI Farm Robotics](https://aifarm.dev)
 
-__10/2025 - Present__ : _Data Engineer_, [Dynamic Advanced Group](https://www.dynamic.com.kh/)
+**Jul 2024–Nov 2024 — Data Scientist Intern**, Ministry of Education, Youth and Sport
 
-__01/2025 - 07/2025__ : _AI Engineer_, [AI Farm Robotics Company](https://aifarm.dev).
+Analyzed national education datasets to identify trends in students, teachers, and schools.
 
-__07/2024 - 11/2024__ : Data Siencetist Intern in __Ministry of Education Youth and Sport__.
-Analyzed national educational datasets to identify trends in Student, Teacher, School.
+**Jan 2024–Jul 2024 — Research Assistant**, Research and Data Analytics Lab, Institute of Technology of Cambodia
 
-__01/2024 - 07/2024__ : Research Assistant in Research and Data Analytics Lab of __Institute of Technology of Cambodia__.
-Conducted research on wireless sensing for human detection and movement tracking using Wi-Fi Channel State Information(CSI).
+Conducted research on wireless sensing for human detection and movement tracking using Wi-Fi Channel State Information (CSI).
 
-# Projects:
+## Education
 
-__Robot Navigation using VLM__
+**Feb 2020–Feb 2025 — Engineer’s Degree in Data Science**
+Institute of Technology of Cambodia, Cambodia
 
-Researched and developped a small to VLM-based system that interprets image-text input to
-generate actionable commands for robot navigation. Programming in Python (using [Flask](https://flask.palletsprojects.com/en/3.0.x/)), the video demo of the project can be watched [here](https://youtu.be/junklMEqFC0).
+## Projects
 
-__RiceCue__
+### Robot Navigation using VLM
 
-leading and developping a small AI-powered mobile app call RiceCue for rice disease detection and prevention. The system classifies rice leaf images into 9 disease categories, provides treatment recommendations, and supports
-Cambodian farmers with a Khmer-friendly interface to improve crop yield. Programming in [Flutter](https://github.com/flutter/flutter) framwork, the poster of this can found [here](https://monyroth07.github.io/assets/app_poster.pdf).
+Researched and developed a small vision-language-model-based system that interprets image and text inputs to generate commands for robot navigation. Built with Python and [Flask](https://flask.palletsprojects.com/en/3.0.x/). Watch the [demo](https://youtu.be/junklMEqFC0).
 
-__Human Detection with WiFi CSI__
+### RiceCue
 
-Assiste on conductig research on human posture estimation using WiFi signals. This work was published at the 13th Scientific Day of ITC. The manuscript of this research can be found [here](https://monyroth07.github.io/assets/Human_detection_with_csi.pdf).
+Developed an AI-powered mobile app for rice disease detection and prevention. It classifies rice leaf images into nine disease categories, provides treatment recommendations, and offers a Khmer-friendly interface for Cambodian farmers. Built with [Flutter](https://github.com/flutter/flutter). View the [project poster](https://monyroth07.github.io/assets/app_poster.pdf).
 
-__Topic Dicovery in Research Paper__
+### Human Detection with Wi-Fi CSI
 
-Implementing Term Frequency-Inverse Document Frequency (TF-IDF)  and Latent Dirichlet Allocation
-(LDA) model for automaticly identify extract underlying topics from user-provided paper abstracts. Programming in Python. The system can be tested [here](https://topic-modelling-lda-f6983.web.app/).
+Assisted with research on human pose estimation using Wi-Fi signals. The work was published at the 13th Scientific Day of ITC. Read the [research manuscript](https://monyroth07.github.io/assets/Human_detection_with_csi.pdf).
+
+### Topic Discovery in Research Papers
+
+Implemented a Python tool using Term Frequency–Inverse Document Frequency (TF-IDF) and Latent Dirichlet Allocation (LDA) to identify topics in user-provided research abstracts. [Try the project](https://topic-modelling-lda-f6983.web.app/).
