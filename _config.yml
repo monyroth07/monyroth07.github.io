@@ -19,7 +19,7 @@ show_minimal: false             # remove all clutter
 
 navigation:
   - {title: "About me", url: "/about_me/", sidebaricon: home}
-  - {title: "Projects", url: "/projects/", sidebaricon: folder}
+  # - {title: "Projects", url: "/projects/", sidebaricon: folder}
   - {title: "Talks & Vlogs", url: "/talks/", sidebaricon: video}
   - {title: "Archive", url: "/archive/", sidebaricon: pen}
 

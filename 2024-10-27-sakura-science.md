@@ -3,6 +3,7 @@ title:  "Experiencing Japan Through the Sakura Science Program"
 mathjax: true
 layout: post
 categories: media
+permalink: /talks/sakura-science/
 ---
 
 ![MUO](https://monyroth07.github.io/assets/images/photo_together.jpg)
